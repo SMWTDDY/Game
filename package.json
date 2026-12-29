@@ -1,0 +1,12 @@
+{
+  "name": "arcade-idle-league",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Play offline microgames in a sandboxed browser and cut silent replays",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "playwright": "^1.56.1"
+  }
+}
