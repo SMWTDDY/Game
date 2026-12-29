@@ -1,0 +1,19 @@
+# Keep local games, runs, credentials and clips out of source control.
+.env*
+*.log
+*.db*
+*.sqlite*
+*.frames
+*.mp4
+*.zip
+__pycache__/
+*.py[cod]
+node_modules/
+.venv/
+data/
+live/
+outputs/
+work/
+games/
+engine/
+*.local.json
